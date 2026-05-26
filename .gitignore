@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Obsidian (workspace, not skill content)
+.obsidian/
+
+# Local notes
+notes.local.md
+scratch/
